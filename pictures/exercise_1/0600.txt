@@ -1,0 +1,19 @@
+ls -l
+total 168
+-rwxr-xr-x  1 andrewvargas  staff  33648 Dec  2 13:58 0600_read_file
+-rw-r--r--  1 andrewvargas  staff   1303 Dec  2 13:57 0600_read_file.c
+-rw-r--r--  1 andrewvargas  staff     14 Dec  2 13:55 output1.txt
+-rwxr-xr-x  1 andrewvargas  staff  33640 Dec  2 13:53 read_file
+-rw-r--r--  1 andrewvargas  staff   1303 Dec  2 13:53 read_file.c
+(base) andrewvargas@Andrews-MacBook-Air-125 src % gcc -o 0600_read_file 0600_read_file.c
+(base) andrewvargas@Andrews-MacBook-Air-125 src % ./0600_read_file
+File descriptor returned by open(): 3
+Successfully wrote 14 bytes to file.
+(base) andrewvargas@Andrews-MacBook-Air-125 src % ls -l
+total 176
+-rwxr-xr-x  1 andrewvargas  staff  33648 Dec  2 13:59 0600_read_file
+-rw-r--r--  1 andrewvargas  staff   1303 Dec  2 13:59 0600_read_file.c
+-rw-r--r--  1 andrewvargas  staff     14 Dec  2 13:55 output1.txt
+-rw-------  1 andrewvargas  staff     14 Dec  2 13:59 output2.txt
+-rwxr-xr-x  1 andrewvargas  staff  33640 Dec  2 13:53 read_file
+-rw-r--r--  1 andrewvargas  staff   1303 Dec  2 13:53 read_file.c

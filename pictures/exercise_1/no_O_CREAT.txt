@@ -1,0 +1,3 @@
+gcc -o no_creat no_creat.c
+(base) andrewvargas@Andrews-MacBook-Air-125 src % ./no_creat
+Error reading file: No such file or directory

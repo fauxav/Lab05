@@ -1,0 +1,7 @@
+./read_file
+File descriptor returned by open(): 3
+Successfully wrote 14 bytes to file.
+(base) andrewvargas@Andrews-MacBook-Air-125 src % cat output1.txt
+Hello CS3750!
+(base) andrewvargas@Andrews-MacBook-Air-125 src % ls -l output1.txt
+-rw-r--r--  1 andrewvargas  staff  14 Dec  2 13:55 output1.txt

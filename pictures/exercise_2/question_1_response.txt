@@ -1,0 +1,8 @@
+./real_read_file  
+open failed: No such file or directory
+(base) andrewvargas@Andrews-MacBook-Air-125 exercise_2 % ls
+real_read_file		real_read_file.c
+(base) andrewvargas@Andrews-MacBook-Air-125 exercise_2 % ./real_read_file
+File contents:
+Hello CS3750!
+

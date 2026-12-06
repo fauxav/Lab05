@@ -1,0 +1,5 @@
+gcc -o real_read_file real_read_file.c
+(base) andrewvargas@Andrews-MacBook-Air-125 exercise_2 % ./real_read_file
+read() returned: 23
+File contents:
+scooby big man attack.

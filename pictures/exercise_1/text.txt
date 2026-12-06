@@ -1,0 +1,7 @@
+ ./mess
+File descriptor returned by open(): 3
+Successfully wrote 12 bytes to file.
+(base) andrewvargas@Andrews-MacBook-Air-125 src % cat output4.txt
+ls -l output4.txt
+We Outside!
+-rw-r--r--  1 andrewvargas  staff  12 Dec  2 14:26 output4.txt
